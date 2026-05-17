@@ -1,0 +1,1 @@
+This usercontroller.js contain password hashing concept which is in task 6
